@@ -2,9 +2,6 @@
 
 A modern travel booking platform built with Laravel and Vue.js, allowing users to browse, book, and manage vacation rental properties.
 
-![Home Page](screenshots/01-home-page.png)
-*Browse beautiful vacation rentals from around the world*
-
 ## 📋 Table of Contents
 
 - [Features](#features)
@@ -35,28 +32,30 @@ A modern travel booking platform built with Laravel and Vue.js, allowing users t
 ## 📸 Screenshots
 
 ### Home Page
-![Home Page](screenshots/01-home-page.png)
-*Browse through featured properties and search by location*
+![Home Page](screenshots/homepage.jpeg)
+
+![Home Page Scrolled](screenshots/homepage_scrolled.jpeg)
+
+*Browse beautiful vacation rentals from around the world*
 
 ### Property Listing
-![Property Listings](screenshots/02-property-listing.png)
+![Property Listings](screenshots/user_listed_property.jpeg)
+
 *View detailed property information including amenities, photos, and pricing*
 
 ### Booking Interface
-![Booking Interface](screenshots/03-booking-interface.png)
+![Booking Interface](screenshots/booking.jpeg)
+
 *Select dates and complete your reservation with ease*
 
-### User Dashboard
-![User Dashboard](screenshots/04-user-dashboard.png)
-*Manage your bookings, view trip details, and access your profile*
-
 ### Property Management
-![Property Management](screenshots/05-property-management.png)
-*Property owners can add, edit, and manage their listings*
+![Pick Listing Type](screenshots/listing_type.jpeg)
 
-### Admin Dashboard
-![Admin Dashboard](screenshots/06-admin-dashboard.png)
-*Administrative controls for managing users, properties, and reservations*
+![Listing Details](screenshots/listing.jpeg)
+
+![Manage Properties](screenshots/manage_properties_page.jpeg)
+
+*Property owners can add, edit, and manage their listings*
 
 ## 🛠️ Technology Stack
 
